@@ -1,0 +1,11 @@
+data/raw/
+data/ebr.duckdb
+outputs/
+__pycache__/
+.venv/
+
+cat >> .gitignore <<'EOF'
+data/sample/
+.pytest_cache/
+*.duckdb
+EOF

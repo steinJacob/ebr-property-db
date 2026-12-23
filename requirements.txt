@@ -1,0 +1,6 @@
+duckdb>=1.0
+pandas>=2.0
+numpy>=1.24
+rapidfuzz>=3.0
+requests>=2.31
+pytest>=8.0
