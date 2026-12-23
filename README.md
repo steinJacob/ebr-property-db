@@ -8,9 +8,9 @@ properties, building permits) into **one clean parcel table**, with cleaned owne
 
 | Dataset | Page | Direct CSV |
 |---|---|---|
-| EBRP Tax Roll | https://data.brla.gov/d/myfc-nh6n | https://data.brla.gov/api/views/myfc-nh6n/rows.csv?accessType=DOWNLOAD |
-| Adjudicated Property | https://data.brla.gov/d/a4h4-zi7e | https://data.brla.gov/api/views/a4h4-zi7e/rows.csv?accessType=DOWNLOAD |
-| EBR Building Permits | https://data.brla.gov/d/7fq7-8j7r | https://data.brla.gov/api/views/7fq7-8j7r/rows.csv?accessType=DOWNLOAD |
+| EBRP Tax Roll | https://data.brla.gov/d/myfc-nh6n | https://data.brla.gov/api/v3/views/myfc-nh6n/export.csv?accessType=DOWNLOAD |
+| Adjudicated Property | https://data.brla.gov/d/a4h4-zi7e | https://data.brla.gov/api/v3/views/a4h4-zi7e/export.csv?accessType=DOWNLOAD |
+| EBR Building Permits | https://data.brla.gov/d/7fq7-8j7r | https://data.brla.gov/api/v3/views/7fq7-8j7r/export.csv?accessType=DOWNLOAD |
 
 Portal home: https://data.brla.gov. The tax roll covers 2015 onward and is large (millions of rows),
 so the download can take a while. Only the latest tax year is used.
