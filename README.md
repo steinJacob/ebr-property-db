@@ -103,7 +103,6 @@ duckdb.connect("data/ebr.duckdb").sql("SELECT * FROM parcels_unified WHERE is_ad
 - owner_name_raw: 0 (0.0%)
 - situs_address_clean: 3,529 (1.7%)
 - assessed_value: 176 (0.1%)
-- last_transfer_date: 209,441 (100.0%)
 
 ### Joins
 - Adjudicated properties matched to a parcel: 10,118 of 10,333 (97.9%)
