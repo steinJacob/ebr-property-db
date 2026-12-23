@@ -1,6 +1,6 @@
 # EBR Property Database
 
-A small Python project built using Claude that merges free East Baton Rouge Parish open data (tax roll, adjudicated
+A small Python project built with assistance from Claude that merges free East Baton Rouge Parish open data (tax roll, adjudicated
 properties, building permits) into **one clean parcel table**, with cleaned owner names, entity
 (LLC) matching, and a data-quality report. Free sources only.
 
